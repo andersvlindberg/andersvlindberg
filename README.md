@@ -2,7 +2,7 @@
 
 Jag vill vara **bryggan mellan verksamhet och teknik**: den som förstår både vad affären behöver och hur datan ska byggas för att ge svaret.
 
-Jag studerar till **Customer Data Developer** på IHM Business School i Stockholm och siktar mot rollen som **analytics engineer** eller **data engineer**. Innan dess har jag jobbat med kundservice, e-handel och analys. Senast byggde jag en daglig GA4-export till BigQuery och en automatisk veckorapport i Python och SQL, och hittade varför Klarna-köpen aldrig nådde GA4.
+Jag studerar till **Customer Data Developer** på IHM Business School i Stockholm och siktar mot rollen som **analytics engineer** **,** **Data Analyst** **eller** **data engineer**. Innan dess har jag jobbat med kundservice, e-handel och analys. Senast byggde jag en daglig GA4-export till BigQuery och en automatisk veckorapport i Python och SQL, och hittade varför Klarna-köpen aldrig nådde GA4.
 
 🔎 **Söker LIA från oktober 2027**
 
@@ -19,12 +19,9 @@ Modellering i dbt Cloud mot Snowflake: källor, staging, marts, tester och dokum
 **[Jarvis](https://github.com/andersvlindberg/jarvis)**
 Röststyrd AI-assistent för Windows i stil med Iron Mans Jarvis: tal till text, Claude med MCP-verktyg som gör saker på datorn, röstsvar och en HUD på skärmen. Planeringsfas, se roadmapen i repot.
 
-**[openGym](https://github.com/andersvlindberg/openGym)** *(fork av [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym))*
-Självhostad gym- och träningstracker med öppen källkod. Jag kör den själv och använder den för att lära mig Docker och self-hosting.
-
 ## Verktyg
 
-`SQL` `Python` `dbt` `Snowflake` `BigQuery` `GA4` `Google Tag Manager` `Git` `GitHub Actions` `DuckDB` `Looker Studio` `Claude Code`
+Ska fylla ut här :) 
 
 ## Kontakt
 
